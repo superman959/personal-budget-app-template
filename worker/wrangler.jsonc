@@ -1,0 +1,28 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "personal-budget",
+  "main": "src/index.ts",
+  "workers_dev": true,
+  "compatibility_date": "2026-08-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": {
+    "PLAID_ENV": "sandbox",
+    "PLAID_CLIENT_NAME": "Personal Budget",
+    "PLAID_CLIENT_USER_ID": "replace-with-a-stable-user-id",
+    "ANDROID_PACKAGE_NAME": "com.example.personalbudget",
+    "APP_TIME_ZONE": "UTC",
+    "PUBLIC_BASE_URL": "https://replace-with-your-worker-url.example"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "personal-budget-db",
+      "database_id": "replace-with-your-d1-database-id",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1
+  }
+}

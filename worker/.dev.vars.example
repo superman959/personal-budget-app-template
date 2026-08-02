@@ -1,0 +1,6 @@
+PLAID_CLIENT_ID=replace_with_your_plaid_client_id
+PLAID_SECRET=replace_with_your_plaid_secret
+TOKEN_ENCRYPTION_KEY=replace_with_32_byte_base64url_key
+APP_API_TOKEN=replace_with_long_random_token
+PLAID_WEBHOOK_SECRET=replace_with_long_random_webhook_secret
+# MIGRATION_TOKEN is optional and should exist only during a one-time migration.

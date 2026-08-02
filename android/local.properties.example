@@ -1,0 +1,4 @@
+# Keep your existing sdk.dir line when copying this file to local.properties.
+sdk.dir=C\:\\path\\to\\Android\\Sdk
+budget.api.baseUrl=https://replace-with-your-backend.example
+budget.api.token=replace-with-a-long-random-app-token
